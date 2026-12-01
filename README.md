@@ -23,20 +23,49 @@ Content lives in Markdown files with YAML frontmatter — no CMS required, just 
 | Blog posts | `content/posts/`  | `title`, `date`, `excerpt`, `tags[]`                 |
 | Events    | `content/events/` | `title`, `start` (ISO date), `end`?, `location`, `excerpt` |
 
-Example post:
+### Example post
 
 ```md
 ---
-title: "A note on the summer sesshin"
-date: "2026-08-01"
-excerpt: "Details for this year's summer retreat."
-tags: ["sesshin"]
+title: "Welcome to the Alki Dharma Community"
+date: "2026-09-01"
+excerpt: "A brief welcome."
+tags: ["community", "news", "welcome"]
 ---
 
-Body text in Markdown.
+We're glad you're here. This site brings together news, schedules, and information about the Alki Dharma community — a buddhist meditation group in West Seattle.
+
+## What you'll find
+
+- **Blog** — announcements and reflections from the community
+- **Events** — upcoming sits, classes, and gatherings
+
+## About the practice
+
+Our doors are open to anyone interested in dharma study, whatever their level of experience. No need to sign up in advance — come as you are.
 ```
 
 The filename (minus `.md`) becomes the page slug. Dates are ISO strings; events sort by `start` and upcoming events come first.
+
+### Events
+
+Special events are listed on the main page.
+
+#### Example Event
+
+```md
+---
+title: "An Example Event"
+start: "2026-09-22"
+end: "2026-09-28"
+time: "6:30PM"
+location: "~~ SPACE ~~"
+excerpt: "A short blurb describing the event"
+---
+
+This is an example event used to demonstrate the event entry format. This is the description
+text of the event.
+```
 
 ## Pages
 
